@@ -50,7 +50,7 @@ const lsName = (name: string) => (name.includes(' ') ? `'${name}'` : name);
       <div>
         <p class="text-sm text-term-dim">// {person.role.toLowerCase()} @ {person.employer.label.toLowerCase()}</p>
         <p class="prompt mt-6 text-sm text-term-text" aria-hidden="true">whoami</p>
-        <h1 class="cursor mt-2 text-3xl leading-tight font-extrabold text-term-green text-glow sm:text-4xl lg:text-5xl">
+        <h1 class="mt-2 text-3xl leading-tight font-extrabold text-term-green text-glow sm:text-4xl lg:text-5xl">
           I am {person.handle},<br />aka {person.name}.
         </h1>
         <p class="mt-6 max-w-xl text-term-text before:text-term-dim before:content-['>_']">{person.tagline}</p>
